@@ -1,0 +1,2 @@
+# MarkdownファイルをGitHubへのアップロード対象から除外
+*.md
