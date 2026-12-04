@@ -276,6 +276,8 @@
       background: var(--paper);
       border: 2px solid var(--color-dark);
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      user-select: none;
+      -webkit-user-select: none;
     }
     .page-controls button {
       min-width: 80px;
@@ -304,6 +306,13 @@
       border-left: 1px solid rgba(12, 7, 171, 0.2);
       border-right: 1px solid rgba(12, 7, 171, 0.2);
       line-height: 48px;
+      cursor: grab;
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: none;
+    }
+    .page-controls span#page-count:active {
+      cursor: grabbing;
     }
 
     /* レスポンシブ対応 */
@@ -409,19 +418,19 @@
 
   <!-- 左サイドバー -->
   <aside class="rail" id="sidebar" aria-label="スライド目次">
-    <a class="rail-brand" href="#s1"><span>Gemini新機能「タスク」入門</span></a>
+    <a class="rail-brand" href="#s1"><span>Gemini タスク機能</span></a>
     <p class="rail-caption">CONTENTS</p>
     <nav class="rail-links">
       <a href="#s1" data-index="0" class="is-current"><span>01</span> はじめに</a>
-      <a href="#s2" data-index="1"><span>02</span> チャットとの違い</a>
-      <a href="#s3" data-index="2"><span>03</span> 仕組みと無料提供</a>
-      <a href="#s4" data-index="3"><span>04</span> 3つのAIモデル</a>
-      <a href="#s5" data-index="4"><span>05</span> 無料と有料の違い</a>
-      <a href="#s6" data-index="5"><span>06</span> 事前準備と切替</a>
-      <a href="#s7" data-index="6"><span>07</span> 実践タスク3選</a>
-      <a href="#s8" data-index="7"><span>08</span> 活用アイデア</a>
-      <a href="#s9" data-index="8"><span>09</span> 安全ルールと注意点</a>
-      <a href="#s10" data-index="9"><span>10</span> 補足とまとめ</a>
+      <a href="#s2" data-index="1"><span>02</span> 使い分け</a>
+      <a href="#s3" data-index="2"><span>03</span> 仕組み</a>
+      <a href="#s4" data-index="3"><span>04</span> プラン比較</a>
+      <a href="#s5" data-index="4"><span>05</span> AIモデル</a>
+      <a href="#s6" data-index="5"><span>06</span> 事前準備</a>
+      <a href="#s7" data-index="6"><span>07</span> 活用アイデア</a>
+      <a href="#s8" data-index="7"><span>08</span> ルールと注意点</a>
+      <a href="#s9" data-index="8"><span>09</span> 補足とまとめ</a>
+      <a href="#s10" data-index="9"><span>10</span> 実践タスク3選</a>
     </nav>
     <div class="rail-bottom">
       <a href="https://co9co9.com/" target="_blank" rel="noopener noreferrer" class="rail-logo-link" aria-label="co9co9 ホームページへ">
@@ -434,20 +443,20 @@
 
   <!-- モバイル用ヘッダー -->
   <header class="mobile-header">
-    <a class="mobile-brand" href="#s1">Gemini新機能「タスク」入門</a>
+    <a class="mobile-brand" href="#s1">Gemini タスク機能</a>
     <details class="mobile-menu" id="mobileMenu">
       <summary>目次 ☰</summary>
       <nav aria-label="モバイル目次">
         <a href="#s1" data-index="0">01 はじめに</a>
-        <a href="#s2" data-index="1">02 チャットとの違い</a>
-        <a href="#s3" data-index="2">03 仕組みと無料提供</a>
-        <a href="#s4" data-index="3">04 3つのAIモデル</a>
-        <a href="#s5" data-index="4">05 無料と有料の違い</a>
-        <a href="#s6" data-index="5">06 事前準備と切替</a>
-        <a href="#s7" data-index="6">07 実践タスク3選</a>
-        <a href="#s8" data-index="7">08 活用アイデア</a>
-        <a href="#s9" data-index="8">09 安全ルールと注意点</a>
-        <a href="#s10" data-index="9">10 補足とまとめ</a>
+        <a href="#s2" data-index="1">02 使い分け</a>
+        <a href="#s3" data-index="2">03 仕組み</a>
+        <a href="#s4" data-index="3">04 プラン比較</a>
+        <a href="#s5" data-index="4">05 AIモデル</a>
+        <a href="#s6" data-index="5">06 事前準備</a>
+        <a href="#s7" data-index="6">07 活用アイデア</a>
+        <a href="#s8" data-index="7">08 ルールと注意点</a>
+        <a href="#s9" data-index="8">09 補足とまとめ</a>
+        <a href="#s10" data-index="9">10 実践タスク3選</a>
         <div class="mobile-logo-wrap">
           <a href="https://co9co9.com/" target="_blank" rel="noopener noreferrer" class="rail-logo-link" aria-label="co9co9 ホームページへ">
             <img src="logo-co9.svg" alt="co9" class="rail-logo" width="857" height="336">
@@ -462,52 +471,52 @@
   <main id="main">
     <section class="page" id="s1">
       <div class="slide-frame">
-        <img src="1表紙.jpg" alt="スライド 01：はじめに" width="2752" height="1536" loading="eager">
+        <img src="01.jpg" alt="スライド 01：はじめに" width="2752" height="1536" loading="eager">
       </div>
     </section>
     <section class="page" id="s2">
       <div class="slide-frame">
-        <img src="2チャットとAIエージェントの違い.jpg" alt="スライド 02：チャットとの違い" width="2752" height="1536" loading="lazy">
+        <img src="02.jpg" alt="スライド 02：使い分け" width="2752" height="1536" loading="lazy">
       </div>
     </section>
     <section class="page" id="s3">
       <div class="slide-frame">
-        <img src="3仕組みと無料提供.jpg" alt="スライド 03：仕組みと無料提供" width="2752" height="1536" loading="lazy">
+        <img src="03.jpg" alt="スライド 03：仕組み" width="2752" height="1536" loading="lazy">
       </div>
     </section>
     <section class="page" id="s4">
       <div class="slide-frame">
-        <img src="4AIモデル.jpg" alt="スライド 04：3つのAIモデル" width="2752" height="1536" loading="lazy">
+        <img src="04.jpg" alt="スライド 04：プラン比較" width="2752" height="1536" loading="lazy">
       </div>
     </section>
     <section class="page" id="s5">
       <div class="slide-frame">
-        <img src="5無料と有料の違い.jpg" alt="スライド 05：無料と有料の違い" width="2752" height="1536" loading="lazy">
+        <img src="05.jpg" alt="スライド 05：AIモデル" width="2752" height="1536" loading="lazy">
       </div>
     </section>
     <section class="page" id="s6">
       <div class="slide-frame">
-        <img src="6準備と画面切り替え.jpg" alt="スライド 06：事前準備と切替" width="2752" height="1536" loading="lazy">
+        <img src="06.jpg" alt="スライド 06：事前準備" width="2752" height="1536" loading="lazy">
       </div>
     </section>
     <section class="page" id="s7">
       <div class="slide-frame">
-        <img src="7実践タスク3選.jpg" alt="スライド 07：実践タスク3選" width="2752" height="1536" loading="lazy">
+        <img src="07.jpg" alt="スライド 07：活用アイデア" width="2752" height="1536" loading="lazy">
       </div>
     </section>
     <section class="page" id="s8">
       <div class="slide-frame">
-        <img src="8活用アイデア.jpg" alt="スライド 08：活用アイデア" width="2752" height="1536" loading="lazy">
+        <img src="08.jpg" alt="スライド 08：ルールと注意点" width="2752" height="1536" loading="lazy">
       </div>
     </section>
     <section class="page" id="s9">
       <div class="slide-frame">
-        <img src="9安全ルールと注意点.jpg" alt="スライド 09：安全ルールと注意点" width="2752" height="1536" loading="lazy">
+        <img src="09.jpg" alt="スライド 09：補足とまとめ" width="2752" height="1536" loading="lazy">
       </div>
     </section>
     <section class="page" id="s10">
       <div class="slide-frame">
-        <img src="10補足とまとめ.jpg" alt="スライド 10：補足とまとめ" width="2752" height="1536" loading="lazy">
+        <img src="10.jpg" alt="スライド 10：実践タスク3選" width="2752" height="1536" loading="lazy">
       </div>
     </section>
   </main>
@@ -600,6 +609,76 @@
       } else if (event.key === 'ArrowLeft' || event.key === 'PageUp') {
         event.preventDefault();
         showIndex(currentIndex - 1);
+      }
+    });
+
+    // ページ操作パネルのドラッグ移動（数字部分をつまんで移動）
+    const pageControls = document.querySelector('.page-controls');
+    let isDragging = false;
+    let dragStartX = 0;
+    let dragStartY = 0;
+    let initialLeft = 0;
+    let initialTop = 0;
+
+    pageCount.setAttribute('title', 'ドラッグして好きな場所に移動できます');
+
+    pageCount.addEventListener('pointerdown', (e) => {
+      if (e.button !== 0 && e.pointerType === 'mouse') return;
+      isDragging = true;
+      pageCount.setPointerCapture(e.pointerId);
+
+      const rect = pageControls.getBoundingClientRect();
+      initialLeft = rect.left;
+      initialTop = rect.top;
+      dragStartX = e.clientX;
+      dragStartY = e.clientY;
+
+      pageControls.style.right = 'auto';
+      pageControls.style.bottom = 'auto';
+      pageControls.style.left = `${initialLeft}px`;
+      pageControls.style.top = `${initialTop}px`;
+    });
+
+    pageCount.addEventListener('pointermove', (e) => {
+      if (!isDragging) return;
+      const dx = e.clientX - dragStartX;
+      const dy = e.clientY - dragStartY;
+
+      let newLeft = initialLeft + dx;
+      let newTop = initialTop + dy;
+
+      const pad = 8;
+      const maxLeft = Math.max(pad, window.innerWidth - pageControls.offsetWidth - pad);
+      const maxTop = Math.max(pad, window.innerHeight - pageControls.offsetHeight - pad);
+
+      newLeft = Math.max(pad, Math.min(newLeft, maxLeft));
+      newTop = Math.max(pad, Math.min(newTop, maxTop));
+
+      pageControls.style.left = `${newLeft}px`;
+      pageControls.style.top = `${newTop}px`;
+    });
+
+    const stopDragging = (e) => {
+      if (!isDragging) return;
+      isDragging = false;
+      try {
+        pageCount.releasePointerCapture(e.pointerId);
+      } catch (_) {}
+    };
+
+    pageCount.addEventListener('pointerup', stopDragging);
+    pageCount.addEventListener('pointercancel', stopDragging);
+
+    // 画面サイズ変更時に枠外へ飛び出さないよう補正
+    window.addEventListener('resize', () => {
+      if (pageControls.style.left && pageControls.style.top) {
+        const pad = 8;
+        const maxLeft = Math.max(pad, window.innerWidth - pageControls.offsetWidth - pad);
+        const maxTop = Math.max(pad, window.innerHeight - pageControls.offsetHeight - pad);
+        const curLeft = parseFloat(pageControls.style.left);
+        const curTop = parseFloat(pageControls.style.top);
+        pageControls.style.left = `${Math.max(pad, Math.min(curLeft, maxLeft))}px`;
+        pageControls.style.top = `${Math.max(pad, Math.min(curTop, maxTop))}px`;
       }
     });
 
